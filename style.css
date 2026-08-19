@@ -1,0 +1,164 @@
+body {
+    font-size: 15pt;
+    margin: 0;
+      background-color:#544D3B;
+      scroll-behavior:smooth;
+}
+  
+
+#logo{
+    background-image:url("/Retro's_20260101_131957_0000.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    padding: 5px;
+    height: 50px;
+    width: 100%;
+}
+
+nav{
+    
+   background:rgba(0,0,0,9); 
+   padding: 1.5rem 5%;
+   position:sticky;
+   justify-content: space-between;
+   align-items: center;
+   z-index: 1000;
+   top: 0;
+   border-bottom: 2px solid #000;
+}
+
+nav a {
+   
+    margin-left: 20px;
+    text-decoration: none;
+    color:#fff;
+    font-weight:bold;
+    margin:0 15px;
+    transition: 0.3s;
+}
+
+a:hover{
+    color: #DC5050;
+}
+
+.hero-container{
+    display: flex;
+    flex-direction: column;
+    color: #D1C27F;
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url("/photo-1517248135467-4c7edcad34c4.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 30pt;
+}
+
+.hero-container h1{
+    margin-bottom: 10px;
+    opacity: 0;
+    animation:fadeInSlide 2s ease-out forwards;
+}
+@keyframes fadeInSlide{
+    0%{
+     opacity: 0;
+     transform: translateX(-20px);
+}
+     100%{
+      opacity:1;
+      transform: translateX(0px);
+     }
+}   
+     
+ .hero-container p{
+     font-size: 12pt;
+     font-style: italic;
+ }    
+     
+ button {
+    display: block;
+    margin: 0 auto;
+    padding: 12px 30px;
+    background-color:#FF2E2E;
+    color:#fff;
+    font-weight: bold;
+    margin-top: 10px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background: #E78C72;
+    transform: scale(1.05);
+}
+
+.container{
+    padding: 50px 10%;
+}
+
+h2{
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 30px;
+    text-align: center;
+    color: #fff;
+    border-bottom: 2px solid #FFCC00;
+}
+
+ .menu-grid{
+    display:grid;
+    grid-template-column:repeat(auto-fit, minmax(280px, 1fr));
+     gap: 20px;
+ }
+ 
+ .card{
+     background: #1E1E1E;
+     padding: 20px;
+     border-radius: 15px;
+     border:1px solid #333;
+     transition:0.3s;
+ }
+ 
+ .card:hover{
+     border-color: #FFCC00;
+     transform: translateY(-5px);
+ }
+ 
+ .card h3{
+     color:#ffcc00;
+     margin-top: 0;
+ }
+ 
+ .card p{
+     font-size:0.9rem;
+     color:#bbb;
+ }
+
+.about-us{
+   background: #1a1a1a;
+   padding:40px 10%; 
+   font-size :0.9rem;
+   color:#bbb;
+   margin-top: 20px;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color:#000;
+    font-size: 0.8rem;
+}
+
+footer a{
+    text-decoration: none;
+    color: #777;
+}
+
+footer p{
+    color: #777;
+}
